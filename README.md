@@ -1,40 +1,70 @@
 # Hi, I'm Tisyha! 👋
 
-🎓 B.Tech Computer Science Engineering Student
+🎓 **B.Tech Computer Science & Engineering Student | 2nd Year**
 
-💻 Interested in Software Development and Problem Solving.
+💻 Passionate about software development, problem-solving, and building practical applications.
 
-🌱 Currently learning Data Structures & Algorithms, Python and SQL.
+🌱 Currently learning **Data Structures & Algorithms, Python, SQL, and Web Development**.
 
-🚀 Building projects that solve real-world problems.
+🚀 Exploring how technology can solve real-world problems through academic and personal projects.
+
+---
 
 ## 🛠️ Tech Stack
 
 - **Languages:** Python, C
-- **Database:** SQL
+- **Database:** SQL, SQLite
+- **Web Development:** HTML, CSS, Flask
 - **Tools:** Git, GitHub, VS Code
-- **Interests:** DSA, Software Development
+- **Core Interests:** Data Structures & Algorithms, Problem Solving, Software Development
+
+---
 
 ## 📌 Featured Projects
 
-### DSA Link Prediction Project
-Implementation of link prediction algorithms using Jaccard Similarity and Katz Index.
+### 1. DSA Link Prediction Project
+Implemented link prediction algorithms using **Jaccard Similarity and Katz Index** to identify potential connections in a graph.
 
-[View Project](https://github.com/Tisyha/DSA-Link-Prediction-Project)
+[View Project →](https://github.com/Tisyha/DSA-Link-Prediction-Project)
 
-### DSA Lab Project
-A Python-based Java Bytecode Subset Simulator.
+### 2. Java Bytecode Subset Simulator
+A Python 3-based simulator that executes a simplified subset of Java Bytecode instructions, including arithmetic, stack operations, local variables, and conditional branching.
 
-[View Project](https://github.com/Tisyha/DSA-Lab-Project)
+**Tested programs:** Minimum and maximum, sorting five numbers, and 2×2 matrix addition.
 
-## 🎯 Currently Working On
+[View Project →](https://github.com/Tisyha/DSA-Lab-Project)
 
-- Improving my DSA and problem-solving skills.
-- Building ASHA Connect, a healthcare-focused project.
-- Learning software development.
+### 3. Course Prerequisite Checker & Academic Progress Tracker
+A group project applying Discrete Mathematics concepts to course eligibility checking and academic progress tracking.
 
-## 🌟 My Goal
+**Concepts:** Sets, propositional logic, relations, DAGs, and DFS.
 
-To become a skilled software developer through consistent learning, practical projects and collaboration.
+[View Project →](https://github.com/Tisyha/DM-Course-Prerequisite-Checker)
 
-Thanks for visiting my profile! 😊
+---
+
+## 🌱 Currently Working On
+
+- Strengthening DSA and problem-solving skills.
+- Developing **ASHA Connect**, a healthcare-focused project.
+- Improving Python and software development skills.
+- Learning Git and collaborative development workflows.
+
+---
+
+## 🎯 My Goals
+
+- Build meaningful real-world projects.
+- Improve coding and analytical skills.
+- Contribute to collaborative projects.
+- Grow as a software developer.
+
+---
+
+## 🤝 Let's Connect
+
+- GitHub: [@Tisyha](https://github.com/Tisyha)
+
+---
+
+*Learning consistently, building projects, and growing one step at a time.* 🌱
